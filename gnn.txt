@@ -1,0 +1,7 @@
+GraphSAGE Node Classifier
+Test accuracy: 89.5%
+Test macro-F1: 0.883
+Confusion matrix:
+[[8 0 0]
+ [1 4 0]
+ [0 1 5]]
